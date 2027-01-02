@@ -1,5 +1,24 @@
 [
   {
+    "id": "zero-knowledge-proofs-cryptography-hub-telegram-26",
+    "title": "r/javascript Global Hub",
+    "platform": "Reddit",
+    "category": "Systems Programming",
+    "memberCount": "32,000+ members",
+    "description": "Real-time updates, releases, and deep-dive technical articles from the Rust systems ecosystem.",
+    "joinUrl": "https://www.reddit.com/r/javascript/",
+    "tags": [
+      "rust",
+      "telegram",
+      "systems",
+      "updates"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "zero-knowledge-proofs-cryptography-hub-discord-25",
     "title": "Rust Language News & Updates",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -834,24 +853,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "zero-knowledge-proofs-cryptography-hub-telegram-26",
-    "title": "r/javascript Global Hub",
-    "platform": "Reddit",
-    "category": "Systems Programming",
-    "memberCount": "32,000+ members",
-    "description": "Real-time updates, releases, and deep-dive technical articles from the Rust systems ecosystem.",
-    "joinUrl": "https://www.reddit.com/r/javascript/",
-    "tags": [
-      "rust",
-      "telegram",
-      "systems",
-      "updates"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "zero-knowledge-proofs-cryptography-hub-reddit-27",

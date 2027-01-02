@@ -4,10 +4,17 @@
     <title>Zero-Knowledge Proofs &amp; Cryptography Hub</title>
     <link>https://zk-proofs-cryptography-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:55:36 GMT</lastBuildDate>
     <atom:link href="https://zk-proofs-cryptography-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: r/javascript Global Hub (Reddit)</title>
+      <link>https://www.reddit.com/r/javascript/</link>
+      <guid isPermaLink="false">https://zk-proofs-cryptography-hub.netlify.app/#zero-knowledge-proofs-cryptography-hub-telegram-26-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:55:36 GMT</pubDate>
+      <description>Newly verified community added to Zero-Knowledge Proofs &amp; Cryptography Hub: Real-time updates, releases, and deep-dive technical articles from the Rust systems ecosystem.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Rust Language News &amp; Updates (Telegram)</title>
       <link>https://t.me/rust_lang_news</link>
       <guid isPermaLink="false">https://zk-proofs-cryptography-hub.netlify.app/#zero-knowledge-proofs-cryptography-hub-discord-25-2026-12-31</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://zk-proofs-cryptography-hub.netlify.app/#zero-knowledge-proofs-cryptography-hub-reddit-2-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:44:17 GMT</pubDate>
       <description>Newly verified community added to Zero-Knowledge Proofs &amp; Cryptography Hub: Subreddit focused on Ethereum network upgrades, Layer 2 rollups, EVM smart contracts, and proof-of-stake economics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/CryptoCurrency Global Hub (Reddit)</title>
-      <link>https://www.reddit.com/r/CryptoCurrency/</link>
-      <guid isPermaLink="false">https://zk-proofs-cryptography-hub.netlify.app/#zero-knowledge-proofs-cryptography-hub-reddit-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:26:12 GMT</pubDate>
-      <description>Newly verified community added to Zero-Knowledge Proofs &amp; Cryptography Hub: The largest cryptocurrency community in the world for market news, tokenomics analysis, and blockchain developments.</description>
     </item>
   </channel>
 </rss>
